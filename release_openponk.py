@@ -59,6 +59,7 @@ ORDERED_REPOSITORIES: List[str] = [
     "openponk",
     "openponk-model",
     "openponk-git",
+    "validation",
     "xmi",
     "uml-xmi",
     "uml-bootstrap-generator",
